@@ -6,8 +6,11 @@
 
 2. Los archivos python creados y modificados para este laboratorio
 > [ETL.py](https://github.com/BI-G15/Lab5/blob/main/ETL.py)
+
 > [crear_tablas.py](https://github.com/BI-G15/Lab5/blob/main/crear_tablas.py)
+
 > [file_util.py](https://github.com/BI-G15/Lab5/blob/main/file_util.py)
+
 > [insert_queries.py](https://github.com/BI-G15/Lab5/blob/main/insert_queries.py)
 
 3. El diagrama de alto nivel como archivo Excel
@@ -18,6 +21,7 @@
 
 5. Notebook con el proceso hecho para el perfilamiento de datos y su version en html
 > [lab5limpieza.ipynb](https://github.com/BI-G15/Lab5/blob/main/lab5limpieza.ipynb)
+
 > [lab5limpieza.html](https://github.com/BI-G15/Lab5/blob/main/lab5limpieza.html)
 
 6. Carpeta con los archivos csv utilizados para la carga de datos
